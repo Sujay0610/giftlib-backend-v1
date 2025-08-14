@@ -1,0 +1,46 @@
+# Core FastAPI and ASGI server
+fastapi
+uvicorn[standard]
+gunicorn
+
+# Database
+psycopg2-binary
+sqlalchemy
+alembic
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Email services
+resend
+
+# HTTP client
+httpx
+requests
+
+# Data processing
+pandas
+openpyxl
+numpy
+
+# Validation and serialization
+pydantic[email]
+pydantic-settings
+
+# Environment and configuration
+python-dotenv
+
+# Utilities
+python-dateutil
+typing-extensions
+
+# Logging and monitoring
+loguru
+
+# File handling
+aiofiles
+
+# JSON handling
+orjson
